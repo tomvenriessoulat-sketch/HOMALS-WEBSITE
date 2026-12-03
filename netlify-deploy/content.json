@@ -1,0 +1,423 @@
+{
+ "infos": {
+  "email": "homals.music@gmail.com",
+  "lien_epk": "https://drive.google.com/drive/folders/1IG1eZBtesPw4WowiqeiXG7nw1xUXfFZk?usp=sharing",
+  "lien_suivre_nouveautes": "https://tunelink.to/homalsfuturetracks",
+  "lien_songkick": "https://www.songkick.com/artists/10044164-homals",
+  "photo_accueil": "/images/hero.jpg",
+  "contacts": [
+   {
+    "titre_fr": "Booking",
+    "titre_en": "Booking",
+    "description_fr": "DJ set, live hybride.",
+    "description_en": "DJ set, hybrid live.",
+    "email": "homals.music@gmail.com"
+   },
+   {
+    "titre_fr": "Management",
+    "titre_en": "Management",
+    "description_fr": "Tjark Hartwig · April22 Music",
+    "description_en": "Tjark Hartwig · April22 Music",
+    "email": "info@april22music.com"
+   },
+   {
+    "titre_fr": "Presse",
+    "titre_en": "Press",
+    "description_fr": "Interviews & collaborations.",
+    "description_en": "Interviews & collaborations.",
+    "email": "homals.music@gmail.com"
+   }
+  ]
+ },
+ "reseaux": [
+  {
+   "nom": "Instagram",
+   "lien": "https://www.instagram.com/homals.music"
+  },
+  {
+   "nom": "Spotify",
+   "lien": "https://open.spotify.com/intl-fr/artist/7puTH2JaAsyNBhdGHbiRid"
+  },
+  {
+   "nom": "SoundCloud",
+   "lien": "https://soundcloud.com/homals"
+  },
+  {
+   "nom": "TikTok",
+   "lien": "https://www.tiktok.com/@homals_music"
+  },
+  {
+   "nom": "Apple Music",
+   "lien": "https://music.apple.com/fr/artist/homals/1426387820"
+  },
+  {
+   "nom": "Twitter / X",
+   "lien": "https://x.com/Homals_music"
+  },
+  {
+   "nom": "Facebook",
+   "lien": "https://www.facebook.com/homals.music"
+  },
+  {
+   "nom": "Bandcamp",
+   "lien": "https://homals.bandcamp.com/"
+  }
+ ],
+ "sorties": [
+  {
+   "titre": "Lovesick (HOMALS Remix)",
+   "artiste": "Mura Masa",
+   "etiquette": "Remix, 2026",
+   "cover": "/images/covers/lovesick-remix.jpg",
+   "lien": "https://tunelink.to/lovesickremix"
+  },
+  {
+   "titre": "iPod Touch (HOMALS Remix)",
+   "artiste": "Ninajirachi",
+   "etiquette": "Remix, 2026",
+   "cover": "/images/covers/ipod-touch-remix.jpg",
+   "lien": "https://tunelink.to/ipodtouchremix"
+  }
+ ],
+ "projets": [
+  {
+   "titre": "Existence",
+   "annee": "2020",
+   "cover": "/images/covers/existence.jpg",
+   "lien": "https://imusiciandigital.lnk.to/Existence",
+   "ouvre_liste_singles": false
+  },
+  {
+   "titre": "Superclub",
+   "annee": "2022",
+   "cover": "/images/covers/superclub.jpg",
+   "lien": "https://superclub.lnk.to/album",
+   "ouvre_liste_singles": false
+  },
+  {
+   "titre": "Create Together Vol. 3",
+   "annee": "2022",
+   "cover": "/images/covers/create-together-vol-3.jpg",
+   "lien": "https://bitbird.lnk.to/ct3",
+   "ouvre_liste_singles": false
+  },
+  {
+   "titre": "Tous les singles",
+   "annee": "2018–2026",
+   "cover": "/images/covers/singles.jpg",
+   "lien": "",
+   "ouvre_liste_singles": true
+  },
+  {
+   "titre": "Even The Sun Will Fade",
+   "annee": "2024",
+   "cover": "/images/covers/even-the-sun-will-fade.jpg",
+   "lien": "https://tunelink.to/eventhesun",
+   "ouvre_liste_singles": false
+  },
+  {
+   "titre": "Even The Sun Will Fade",
+   "annee": "2024",
+   "cover": "/images/covers/even-the-sun-will-fade-bandcamp.jpg",
+   "lien": "https://homals.bandcamp.com/album/even-the-sun-will-fade",
+   "ouvre_liste_singles": false
+  }
+ ],
+ "titres": [
+  {
+   "titre": "Around Me",
+   "artistes": "HOMALS, rosarrie",
+   "spotify": "https://open.spotify.com/track/7uUPZg4XSFGPhp5tPVFHx4",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/around-me-feat-rosarrie-single/1846355675",
+   "deezer": "https://www.deezer.com/en/track/3599019322"
+  },
+  {
+   "titre": "Run It !",
+   "artistes": "HOMALS, artemis orion",
+   "spotify": "https://open.spotify.com/track/6BfyPyGIV96tEgMjdoiCnd",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/run-it-feat-artemis-orion-single/1823127129",
+   "deezer": "https://www.deezer.com/en/track/3431515571"
+  },
+  {
+   "titre": "So Long",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/0qX4dl4Z3IguJuwI2KD6Jp",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/alone-together-ep/1772405211",
+   "deezer": "https://www.deezer.com/en/track/2680569972"
+  },
+  {
+   "titre": "Empress Of The Sun",
+   "artistes": "HOMALS, Akacia",
+   "spotify": "https://open.spotify.com/track/0Q1Tx6PhW8SEY9VqQCeg1D",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/empress-of-the-sun-single/1742858846",
+   "deezer": "https://www.deezer.com/en/track/2764341091"
+  },
+  {
+   "titre": "Burn Slowly",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/4ntHXQytI2zOnasemJww5U",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/burn-slowly-single/1761378832",
+   "deezer": "https://www.deezer.com/en/track/2923723911"
+  },
+  {
+   "titre": "Alone, Together",
+   "artistes": "HOMALS, Meyze",
+   "spotify": "https://open.spotify.com/track/69HQ3lfh2HageYahF6x3Q1",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/alone-together-ep/1772405211",
+   "deezer": "https://www.deezer.com/en/track/2986498001"
+  },
+  {
+   "titre": "Always The Eyes",
+   "artistes": "HOMALS, Goodknight.",
+   "spotify": "https://open.spotify.com/track/13ISlDKcFIxJ3uvzi2TJZ1",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/always-the-eyes-single/1777174239",
+   "deezer": "https://www.deezer.com/en/track/3068333251"
+  },
+  {
+   "titre": "Even The Sun Will Fade",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/0UaEUfeqXBXnd4l54gWnFH",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/album/even-the-sun-will-fade-ep/1777950205",
+   "deezer": "https://www.deezer.com/en/track/3073397021"
+  },
+  {
+   "titre": "Ataraxia",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/1op97Q02lrus8cLM2nmiui",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/artist/50177152"
+  },
+  {
+   "titre": "We're Cool",
+   "artistes": "Miae, HOMALS & others",
+   "spotify": "https://open.spotify.com/track/6td5N7aYtCwuaFXqRFkwR2",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/artist/50177152"
+  },
+  {
+   "titre": "Enfance",
+   "artistes": "Yumo, HOMALS",
+   "spotify": "https://open.spotify.com/track/6bQAkA4cbLt4FkrlQ8XniW",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/1514313442"
+  },
+  {
+   "titre": "Fantasy",
+   "artistes": "HOMALS, Devyn Moon",
+   "spotify": "https://open.spotify.com/track/4Qa4qOmEYdJ0GnnI9jdHB6",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/1449793092"
+  },
+  {
+   "titre": "Reckless",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/4mqnob4lvBMSyIumquuDKn",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/1449793102"
+  },
+  {
+   "titre": "What About Me?",
+   "artistes": "HOMALS, Tim Moyo",
+   "spotify": "https://open.spotify.com/track/5mqPh1V3k4BrjZ3IGZz6zm",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/song/what-about-me-feat-tim-moyo/1578953239",
+   "deezer": "https://www.deezer.com/en/track/1449793112"
+  },
+  {
+   "titre": "Hopeful",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/5sTHLufoMFlLhS5A6JDzLg",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/1449793122"
+  },
+  {
+   "titre": "Forget",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/0ET72R1uOQpTWxRxhDxHr1",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/1449793132"
+  },
+  {
+   "titre": "Awakening",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/2AYYSxkG6MFV9vhqRmFLNs",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/762629142"
+  },
+  {
+   "titre": "Levitate",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/6vIuvs1XFJEp4JkGCMm1oK",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/705249552"
+  },
+  {
+   "titre": "Hypnagogia",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/0YV3PywSFVofMnLV9SYCEL",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/artist/50177152"
+  },
+  {
+   "titre": "Lunar",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/1qda7yuxRoIu631BiyRdyI",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/573363732"
+  },
+  {
+   "titre": "Sheeta",
+   "artistes": "HOMALS",
+   "spotify": "https://open.spotify.com/track/6NSLoJIx2WCqDJ6Vj9GaV4",
+   "youtube": "https://www.youtube.com/channel/UCr19k5YghVJTTaUDKSdH_cQ",
+   "soundcloud": "https://soundcloud.com/homals/sheeta-3",
+   "apple_music": "https://music.apple.com/fr/artist/homals/1426387820",
+   "deezer": "https://www.deezer.com/en/track/542105822"
+  }
+ ],
+ "dates": [
+  {
+   "evenement": "CombHouse 5",
+   "lieu": "Figeac",
+   "date": "2026-11-01",
+   "lien": ""
+  },
+  {
+   "evenement": "CombHouse 4",
+   "lieu": "Figeac",
+   "date": "2025-10-01",
+   "lien": ""
+  },
+  {
+   "evenement": "Académie du Climat",
+   "lieu": "Paris",
+   "date": "2024-09-01",
+   "lien": ""
+  },
+  {
+   "evenement": "Electrolapse",
+   "lieu": "Lyon",
+   "date": "2023-08-01",
+   "lien": ""
+  },
+  {
+   "evenement": "CombHouse",
+   "lieu": "Figeac",
+   "date": "2023-07-01",
+   "lien": ""
+  },
+  {
+   "evenement": "Delta Festival",
+   "lieu": "Marseille",
+   "date": "2022-06-01",
+   "lien": ""
+  },
+  {
+   "evenement": "Bitbird",
+   "lieu": "Create Together Online Party",
+   "date": "2022-05-01",
+   "lien": ""
+  },
+  {
+   "evenement": "HOKO",
+   "lieu": "La Drôle de Barge, Nantes",
+   "date": "2021-04-01",
+   "lien": ""
+  }
+ ],
+ "bio": {
+  "photo": "/images/bio.jpg",
+  "genres": [
+   "Dreamy Dance",
+   "UK Garage",
+   "Electronic"
+  ],
+  "texte_fr": "Dans le **sud-ouest de la France**, les étés sont si longs qu'on pouvait disparaître dehors du matin jusqu'à ce que le ciel flambe. J'ai grandi comme ça, libre, à crier dans le vide juste pour entendre mon écho me répondre. C'est peut-être pour ça que je fais de la musique. Pour que quelque chose revienne.\n\nNé avec le nouveau millénaire, j'ai grandi entre les champs de fleurs et les écrans, sans que l'un efface l'autre. Mon ordinateur n'a jamais été une fuite, c'est la fenêtre par laquelle je transmets ce que le dehors m'a donné : des mélodies éthérées et des textures futuristes pour figer un instant avant qu'il ne disparaisse. Un checkpoint dans le temps qui passe.",
+  "phrase_finale_fr": "On se retrouve au prochain.",
+  "texte_en": "In the **Southwest of France**, the summers are so long that you could disappear outside from dawn until the sky caught fire. That's how I grew up, free, screaming into the void just to hear my own echo answer back. Maybe that's why I make music. So that something comes back.\n\nBorn with the new millennium, I grew up between fields of flowers and screens, without one ever erasing the other. My computer was never an escape; it's the window through which I transmit what the outdoors gave me: ethereal melodies and futuristic textures to freeze a moment before it vanishes. A checkpoint in the passage of time.",
+  "phrase_finale_en": "See you at the next one.",
+  "credit_photo": "Jules Cathala",
+  "lien_credit_photo": ""
+ },
+ "photos": [
+  {
+   "photo": "/images/galerie/photo-01.jpg",
+   "credit": "Valentin Folliet",
+   "lien_credit": "https://www.instagram.com/homals.music"
+  },
+  {
+   "photo": "/images/galerie/photo-02.jpg",
+   "credit": "Valentin Folliet",
+   "lien_credit": "https://www.instagram.com/homals.music"
+  },
+  {
+   "photo": "/images/galerie/photo-03.jpg",
+   "credit": "Valentin Folliet",
+   "lien_credit": "https://www.instagram.com/homals.music"
+  },
+  {
+   "photo": "/images/galerie/photo-04.jpg",
+   "credit": "Valentin Folliet",
+   "lien_credit": "https://www.instagram.com/homals.music"
+  },
+  {
+   "photo": "/images/galerie/photo-05.jpg",
+   "credit": "",
+   "lien_credit": ""
+  },
+  {
+   "photo": "/images/galerie/photo-06.jpg",
+   "credit": "",
+   "lien_credit": ""
+  },
+  {
+   "photo": "/images/galerie/photo-07.jpg",
+   "credit": "",
+   "lien_credit": ""
+  },
+  {
+   "photo": "/images/galerie/photo-08.jpg",
+   "credit": "Lily DKB",
+   "lien_credit": "https://www.instagram.com/homals.music"
+  }
+ ]
+}
